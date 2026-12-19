@@ -36,7 +36,7 @@
       '<p class="muted small">点線の語をタップすると意味が出ます（単語帳の語です）。</p><div id="wb" class="wbox"></div>' +
       '<button class="btn block" id="tr">日本語訳を見る</button><div id="trb"></div>' +
       '<div class="box"><b class="t">一言まとめ</b>' + esc(it.summary) + '</div>' +
-      '<button class="btn primary block" id="go">問題へ（内容 ' + it.qs.length + '問 ＋ 単語 ' + it.vocab.length + '問）</button>';
+      '<button class="btn primary block" id="go">問題へ（内容 ' + it.qs.length + '問 ＋ 単語 ' + (it.quiz || it.vocab).length + '問）</button>';
     app.innerHTML = h;
     document.getElementById('p1').onclick = function () { play('audio/c/' + it.id + '.mp3', 1); };
     document.getElementById('p2').onclick = function () { play('audio/c/' + it.id + '.mp3', 0.75); };
@@ -62,7 +62,7 @@
       var opts = E.shuffle(q.opts.map(function (o, i) { return { o: o, a: i === q.ans }; }));
       Q.push({ type: 'r', q: q.q, opts: opts.map(function (x) { return x.o; }), ans: q.opts[q.ans], w: q.why });
     });
-    E.shuffle(it.vocab).forEach(function (id) {
+    E.shuffle(it.quiz || it.vocab).forEach(function (id) {
       var w = T[id];
       Q.push({ type: 'v', q: w.en, opts: E.shuffle([w.ja].concat(distract(w))), ans: w.ja, w: w.en + '＝' + w.ja + '\n' + w.ex, id: id });
     });
