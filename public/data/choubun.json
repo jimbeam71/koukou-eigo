@@ -1,0 +1,182 @@
+{
+ "version": 1,
+ "note": "長文。en内の {{表示形|原形}} が重要語（単語帳の語）。vocabは単語帳のid。",
+ "items": [
+  {
+   "id": "c01",
+   "tag": "人間心理",
+   "title": "Why Waiting Feels So Long",
+   "titleJa": "待ち時間が長く感じるのはなぜ？",
+   "en": "A bakery owner had a {{problem|problem}}. Her {{customers|customer}} often {{complained|complain}} about the long line, even though it moved quickly. So she tried a simple idea: she put funny posters on the wall and gave each person a free {{sample|sample}}. The complaints almost {{disappeared|disappear}}, yet the line was still the same length. {{Research|research}} shows this is no {{accident|accident}}. {{Empty|empty}} time seems longer than {{busy|busy}} time. When people have something to do, they are less {{likely|likely}} to {{notice|notice}} the {{delay|delay}}. Of course, nobody should {{waste|waste}} time on {{purpose|purpose}}. But if you must wait, bring something to read.",
+   "ja": "あるパン屋の店主には悩みがあった。客が、行列は早く進んでいるのに、長いと文句を言うのだ。そこで彼女は簡単な方法を試した。壁におもしろいポスターをはり、ひとりひとりに無料の試食を配ったのだ。苦情はほとんどなくなったが、行列の長さは同じままだった。研究によると、これは偶然ではない。何もしない時間は、忙しい時間より長く感じられる。することがあると、人は待たされていることに気づきにくくなるのだ。もちろん、わざと時間をむだにするべきではない。でも、待たなければならないなら、何か読むものを持っていこう。",
+   "summary": "待ち時間は「何もしない」と長く感じる。待つなら、何か読むものを持っていこう。",
+   "vocab": [
+    "w059",
+    "w660",
+    "w139",
+    "w1133",
+    "w231",
+    "w279",
+    "w644",
+    "w124",
+    "w054",
+    "w022",
+    "w073",
+    "w332",
+    "w439",
+    "w097"
+   ],
+   "qs": [
+    {
+     "q": "パン屋の店主が試した方法は何ですか。",
+     "opts": [
+      "行列を短くするために、店員を増やした",
+      "おもしろいポスターをはり、無料の試食を配った",
+      "パンの値段を安くした",
+      "客に早く並ぶようにお願いした"
+     ],
+     "ans": 1,
+     "why": "本文に「壁におもしろいポスターをはり、ひとりひとりに無料の試食を配った」とあります。"
+    },
+    {
+     "q": "苦情が減った理由として、本文の内容に合うものはどれですか。",
+     "opts": [
+      "行列がほんとうに短くなったから",
+      "客が待つのが好きになったから",
+      "することがあると、待たされていることに気づきにくいから",
+      "試食でお腹がいっぱいになったから"
+     ],
+     "ans": 2,
+     "why": "行列の長さは同じままでした。「することがあると、待たされていることに気づきにくくなる」が理由です。"
+    },
+    {
+     "q": "筆者が最後に伝えたいことはどれですか。",
+     "opts": [
+      "待ち時間はむだにしてかまわない",
+      "待たなければならないなら、何かを持っていくとよい",
+      "パン屋は行列をなくすべきだ",
+      "待つのは絶対にやめたほうがよい"
+     ],
+     "ans": 1,
+     "why": "最後の文「待たなければならないなら、何か読むものを持っていこう」にあたります。"
+    }
+   ],
+   "words": 95
+  },
+  {
+   "id": "c02",
+   "tag": "お金・社会のしくみ",
+   "title": "Why Prices End in 98",
+   "titleJa": "値段が「98」で終わるのはなぜ？",
+   "en": "Look at the {{price|price}} tags in any shop. Many of them end in 98 or 99, like 1,980 yen. Why? The store does not {{gain|gain}} much from two yen. The real {{reason|reason}} is in our brains. We {{tend|tend}} to read numbers from left to right, so we {{notice|notice}} the first digit most. A price of 1,980 feels like \"one thousand something,\" not \"two thousand,\" even though the difference is {{tiny|tiny}}. Shop owners know this {{technique|technique}} well, and studies {{suggest|suggest}} that it often works. So when you {{buy|buy}} something, ask yourself: \"Am I really {{saving|save}} money, or just following a trick?\"",
+   "ja": "どの店でも値札を見てみよう。多くの値段が、1,980円のように98や99で終わっている。なぜか。店は2円ではたいして得をしない。本当の理由は私たちの脳にある。人は数字を左から右へ読みがちなので、最初の数字がいちばん目につく。1,980円は、差がほんのわずかでも、「2千円」ではなく「1千何百円」に感じられる。店の人はこの方法をよく知っていて、研究によれば、たいていうまくいくらしい。だから何かを買うときは、自分に問いかけてみよう。「本当に節約しているのか、それともただ手口に乗っているだけか？」",
+   "summary": "98円の値段は、左の数字が目につく脳のクセを使った工夫。買う前に「本当に得か」を考えよう。",
+   "vocab": [
+    "w503",
+    "w425",
+    "w258",
+    "w030",
+    "w073",
+    "w530",
+    "w283",
+    "w015",
+    "w201",
+    "w034"
+   ],
+   "qs": [
+    {
+     "q": "値段が98や99で終わる「本当の理由」として、本文に合うものはどれですか。",
+     "opts": [
+      "店が2円ぶん多くもうけるため",
+      "人の脳は、最初の数字をいちばん目にとめやすいから",
+      "98は縁起のよい数字だから",
+      "お釣りを少なくできるから"
+     ],
+     "ans": 1,
+     "why": "「店は2円ではたいして得をしない」。本当の理由は、脳が左の数字を強く意識することです。"
+    },
+    {
+     "q": "本文によると、1,980円は人にどう感じられやすいですか。",
+     "opts": [
+      "2千円台の高いものに感じられる",
+      "ほとんど無料に感じられる",
+      "1千何百円という値段に感じられる",
+      "値段がわからなくなる"
+     ],
+     "ans": 2,
+     "why": "「『2千円』ではなく『1千何百円』に感じられる」と書かれています。"
+    },
+    {
+     "q": "筆者が読者にすすめていることはどれですか。",
+     "opts": [
+      "98で終わる店では買わない",
+      "買う前に、本当に得かどうか自分に問いかける",
+      "値段を見ずに買う",
+      "2円まけてもらう"
+     ],
+     "ans": 1,
+     "why": "最後に「本当に節約しているのか、ただ手口に乗っているだけか」と自分に問いかけるよう勧めています。"
+    }
+   ],
+   "words": 100
+  },
+  {
+   "id": "c03",
+   "tag": "生活の裏技",
+   "title": "A Short Nap Is Smart",
+   "titleJa": "短い昼寝は賢い",
+   "en": "Many students {{believe|believe}} that studying all night is the best way to {{prepare|prepare}} for a test. However, scientists {{suggest|suggest}} that this is a {{mistake|mistake}}. Without {{enough|enough}} {{sleep|sleep}}, your brain cannot keep new things in {{memory|memory}} well. A short nap of about twenty minutes can help you feel more awake afterward. But be {{careful|careful}}: if you sleep too long, you may feel {{heavy|heavy}} and confused when you {{wake|wake}} up. So set an alarm and keep your nap short. A short nap is not being {{lazy|lazy}}. It is a smart way to help your memory.",
+   "ja": "多くの生徒が、一晩じゅう勉強するのがテストの準備にいちばんだと信じている。しかし科学者は、それはまちがいだと言う。睡眠が足りないと、脳は新しいことをうまく記憶にとどめておけない。20分ほどの短い昼寝をすると、そのあとすっきり目がさめやすい。ただし注意。長く寝すぎると、起きたときに体が重く、ぼんやりしてしまうことがある。だからアラームをかけて、昼寝は短くしよう。短い昼寝はなまけではない。記憶を助ける、賢い方法なのだ。",
+   "summary": "徹夜より睡眠。昼寝は20分ほどにして、アラームをかけよう。",
+   "vocab": [
+    "w005",
+    "w344",
+    "w015",
+    "w256",
+    "w003",
+    "w302",
+    "w653",
+    "w323",
+    "w318",
+    "w031",
+    "w724"
+   ],
+   "qs": [
+    {
+     "q": "「一晩じゅう勉強する」ことについて、科学者はどう考えていますか。",
+     "opts": [
+      "いちばんよい方法だ",
+      "まちがいだと考えている",
+      "昼寝より効果がある",
+      "テストの前日だけならよい"
+     ],
+     "ans": 1,
+     "why": "科学者は「これはまちがいだ」と示唆しています。"
+    },
+    {
+     "q": "昼寝を長くしすぎると、どうなることがありますか。",
+     "opts": [
+      "記憶がさらによくなる",
+      "夜に眠れなくなる",
+      "起きたとき、体が重くぼんやりする",
+      "夢を見なくなる"
+     ],
+     "ans": 2,
+     "why": "「長く寝すぎると、起きたときに体が重く、ぼんやりしてしまう」とあります。"
+    },
+    {
+     "q": "筆者の考えに合うものはどれですか。",
+     "opts": [
+      "昼寝はなまけの証拠だ",
+      "短い昼寝は、記憶を助ける賢い方法だ",
+      "昼寝は1時間以上するべきだ",
+      "睡眠は記憶に関係ない"
+     ],
+     "ans": 1,
+     "why": "最後の文で「記憶を助ける、賢い方法」と述べています。"
+    }
+   ],
+   "words": 93
+  }
+ ]
+}

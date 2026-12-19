@@ -170,3 +170,9 @@ p{margin:0 0 10px}
 .why summary{font-weight:800;cursor:pointer;min-height:32px}
 .why p{margin:8px 0}
 .why .box{background:var(--card)}
+
+/* 長文：重要語（タップで意味） */
+.passage{font-size:18px;line-height:2;margin:0}
+.vw{border-bottom:2px dotted var(--accent);cursor:pointer;padding:0 1px}
+.vw.on{background:var(--accent-soft);border-radius:4px}
+.wbox{position:sticky;bottom:8px;z-index:5}

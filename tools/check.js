@@ -39,5 +39,13 @@ kiru.items.forEach(it => {
   [''].concat(it.chunks.map((c, i) => '_' + i)).forEach(s => { if (!fs.existsSync(base + 'audio/k/' + it.id + s + '.mp3')) errs.push('音声なし audio/k/' + it.id + s + '.mp3'); });
 });
 console.log('切る練習', kiru.items.length, '題  level別', [1, 2, 3].map(l => kiru.items.filter(i => i.level === l).length));
+const cb = JSON.parse(fs.readFileSync(base + 'data/choubun.json', 'utf8'));
+cb.items.forEach(it => {
+  if (!fs.existsSync(base + 'audio/c/' + it.id + '.mp3')) errs.push('音声なし audio/c/' + it.id + '.mp3');
+  it.vocab.forEach(v => { if (!ids.has(v)) errs.push(it.id + ' 重要語idが単語帳にない ' + v); });
+  if (it.vocab.length < 10) errs.push(it.id + ' 重要語が10個未満');
+  it.qs.forEach(q => { if (q.opts.length !== 4 || q.ans < 0 || q.ans > 3) errs.push(it.id + ' 問題の選択肢'); });
+});
+console.log('長文', cb.items.length, '本');
 console.log(errs.length ? 'ERRORS:\n' + errs.join('\n') : 'ALL OK');
 process.exit(errs.length ? 1 : 0);
