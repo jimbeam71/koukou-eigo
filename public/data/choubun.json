@@ -198,6 +198,327 @@
     "w015",
     "w256"
    ]
+  },
+  {
+   "id": "c04",
+   "tag": "人間心理",
+   "title": "Don't Finish a Bad Movie",
+   "titleJa": "つまらない映画は最後まで見なくていい",
+   "en": "You buy a movie ticket, and after twenty minutes you {{realize|realize}} the film is terrible. Do you stay? Most people do, because they hate to {{waste|waste}} the money. But the money is already gone, whether you stay or not. Economists call this a sunk {{cost|cost}}. A {{reasonable|reasonable}} person asks only one question: \"What will make the rest of my day better?\" If the answer is \"anything else,\" leave. Good {{decisions|decision}} look forward, not back. The same {{rule|rule}} works for bad meals and old hobbies. It is hard to {{admit|admit}} a {{mistake|mistake}}, but staying in one only brings more {{regret|regret}}. Learn to {{avoid|avoid}} that trap.",
+   "ja": "映画のチケットを買い、20分後にその映画がひどいと気づく。さて、席に残るだろうか。たいていの人は残る。お金をむだにしたくないからだ。でも、残っても出ても、お金はもう戻らない。経済学者はこれを「埋没費用」と呼ぶ。理性的な人は、ただ1つの質問をする。「この先の時間を何が一番よくするか？」答えが「ほかの何でも」なら、席を立とう。よい判断は、後ろではなく前を見る。同じルールは、まずい食事や古い趣味にも使える。まちがいを認めるのはむずかしいが、そこにとどまっても後悔が増えるだけだ。そのわなを避けられるようになろう。",
+   "summary": "払ったお金は戻らない。これからの時間がよくなるほうを選ぼう。",
+   "qs": [
+    {
+     "q": "映画の例で、多くの人が席に残る理由として本文に合うものはどれですか。",
+     "opts": [
+      "映画の続きが気になるから",
+      "お金をむだにしたくないから",
+      "友だちが一緒にいるから",
+      "席を立つのが恥ずかしいから"
+     ],
+     "ans": 1,
+     "why": "「お金をむだにしたくないから残る」と書かれています。"
+    },
+    {
+     "q": "本文の「埋没費用（sunk cost）」の考え方に合うものはどれですか。",
+     "opts": [
+      "払ったお金は、残っても出ても戻らない",
+      "払ったお金は、最後まで見れば戻る",
+      "お金は安いほど後悔しない",
+      "高い映画ほどおもしろい"
+     ],
+     "ans": 0,
+     "why": "「残っても出ても、お金はもう戻らない」とあります。"
+    },
+    {
+     "q": "筆者がすすめている判断のしかたはどれですか。",
+     "opts": [
+      "払ったお金を取り返すことを第一に考える",
+      "これからの時間が、よりよくなるほうを選ぶ",
+      "一度始めたことは必ず最後までやる",
+      "人の意見に合わせる"
+     ],
+     "ans": 1,
+     "why": "「この先の時間を何が一番よくするか」と問い、よい判断は前を見ると述べています。"
+    }
+   ],
+   "vocab": [
+    "w156",
+    "w439",
+    "w113",
+    "w1021",
+    "w745",
+    "w504",
+    "w127",
+    "w256",
+    "w345",
+    "w012"
+   ],
+   "quiz": [
+    "w439",
+    "w1021",
+    "w127",
+    "w345",
+    "w012"
+   ],
+   "words": 104
+  },
+  {
+   "id": "c05",
+   "tag": "生活の裏技",
+   "title": "Test Yourself, Don't Just Reread",
+   "titleJa": "読み返すより、自分でテストする",
+   "en": "Many students {{prepare|prepare}} for tests by reading their notes again and again. It feels {{comfortable|comfortable}}, but it is not very {{efficient|efficient}}. {{Research|research}} shows a better way: close the book and try to {{recall|recall}} the answer. Even when you {{fail|fail}}, your brain works harder, and the {{memory|memory}} becomes stronger. This is called the testing effect. Use flash cards or a blank sheet of paper. Wait a day, then test yourself again. Short, {{frequent|frequent}} practice can {{increase|increase}} your score more than one long night. The biggest {{benefit|benefit}} is that you find your weak points early.",
+   "ja": "多くの生徒は、ノートを何度も読み返してテストの準備をする。それは楽だが、あまり効率がよくない。研究によれば、もっとよい方法がある。本を閉じて、答えを思い出そうとするのだ。たとえ失敗しても、脳はよりはたらき、記憶は強くなる。これは「テスト効果」と呼ばれる。単語カードや白い紙を使おう。1日あけて、もう一度自分でテストする。短く頻繁に練習すれば、一晩の長い勉強より点数が上がることもある。いちばんの利点は、弱点に早く気づけることだ。",
+   "summary": "読み返すより「思い出す練習」。1日あけて、短く何度もテストしよう。",
+   "qs": [
+    {
+     "q": "本文で「あまり効率がよくない」とされている勉強法はどれですか。",
+     "opts": [
+      "単語カードを使う",
+      "ノートを何度も読み返す",
+      "白い紙に書き出す",
+      "1日あけて練習する"
+     ],
+     "ans": 1,
+     "why": "「ノートを何度も読み返す」ことが、楽だが効率がよくないとされています。"
+    },
+    {
+     "q": "「テスト効果」の説明として、本文に合うものはどれですか。",
+     "opts": [
+      "テストの点が悪いと記憶が弱くなる",
+      "思い出そうとすると、失敗しても記憶が強くなる",
+      "テストは1回だけ受けるのが最も効果的",
+      "テストの前日は何もしないほうがよい"
+     ],
+     "ans": 1,
+     "why": "「たとえ失敗しても、脳はよりはたらき、記憶は強くなる」と述べています。"
+    },
+    {
+     "q": "筆者がすすめている練習のしかたはどれですか。",
+     "opts": [
+      "一晩に長時間まとめて勉強する",
+      "短い練習を、間をあけて何度もする",
+      "1回だけ集中して問題を解く",
+      "ノートを見ながら問題を解く"
+     ],
+     "ans": 1,
+     "why": "「短く頻繁な練習は、一晩の長い勉強より点数を上げる」とあります。"
+    }
+   ],
+   "vocab": [
+    "w344",
+    "w543",
+    "w550",
+    "w279",
+    "w861",
+    "w337",
+    "w653",
+    "w1012",
+    "w017",
+    "w013"
+   ],
+   "quiz": [
+    "w550",
+    "w279",
+    "w861",
+    "w1012",
+    "w017",
+    "w013"
+   ],
+   "words": 93
+  },
+  {
+   "id": "c06",
+   "tag": "雑学",
+   "title": "Honey Never Goes Bad",
+   "titleJa": "ハチミツはほとんど腐らない",
+   "en": "Honey is one of the few foods that almost never goes bad. It {{contains|contain}} very little water, so most {{bacteria|bacteria}} cannot grow in it. Jars of honey found in {{ancient|ancient}} tombs are said to be still safe to eat. Of course, do not {{suppose|suppose}} that every old jar is perfect. But a bottle in your kitchen will {{likely|likely}} stay good for years, and it does not {{require|require}} a refrigerator. Honey can even {{preserve|preserve}} fruit, and it is {{especially|especially}} nice on toast. One {{risk|risk}} is real, though: honey can {{cause|cause}} serious illness in a baby under one year old, so never give it to one.",
+   "ja": "ハチミツは、ほとんど傷まない数少ない食べ物のひとつだ。水分がとても少ないので、たいていの細菌はその中で育てない。古代の墓から見つかったハチミツのつぼは、今でも食べられると言われている。もちろん、古いつぼがみな完璧だと思ってはいけない。でも、台所にあるびんは、ふたを閉めておけば、何年ももつ可能性が高く、冷蔵庫もいらない。ハチミツは果物を保存することさえできるし、トーストにのせると特においしい。ただし、本当の危険がひとつある。ハチミツは、1歳未満の赤ちゃんに重い病気を起こすことがあるので、絶対にあげてはいけない。",
+   "summary": "ハチミツは水分が少なく傷みにくい。ただし1歳未満の赤ちゃんには絶対あげない。",
+   "qs": [
+    {
+     "q": "ハチミツがほとんど傷まない理由として、本文に合うものはどれですか。",
+     "opts": [
+      "砂糖がたくさん入っているから",
+      "水分が少なく、たいていの細菌が育てないから",
+      "冷蔵庫で冷やしているから",
+      "古い墓の中に置かれていたから"
+     ],
+     "ans": 1,
+     "why": "「水分がとても少ないので、たいていの細菌は育てない」とあります。"
+    },
+    {
+     "q": "家庭での保存について、本文に合うものはどれですか。",
+     "opts": [
+      "必ず冷蔵庫に入れる",
+      "ふたを閉めておけば、何年ももつ可能性が高い",
+      "1か月以内に食べきる",
+      "古いびんはすべて安全だ"
+     ],
+     "ans": 1,
+     "why": "「ふたを閉めておけば何年ももつ可能性が高く、冷蔵庫もいらない」とあります。"
+    },
+    {
+     "q": "筆者が最後に注意していることはどれですか。",
+     "opts": [
+      "果物に使ってはいけない",
+      "1歳未満の赤ちゃんに与えてはいけない",
+      "トーストにのせてはいけない",
+      "古いびんは捨てるべきだ"
+     ],
+     "ans": 1,
+     "why": "「1歳未満の赤ちゃんには絶対あげない」と注意しています。"
+    }
+   ],
+   "vocab": [
+    "w064",
+    "w1278",
+    "w918",
+    "w680",
+    "w022",
+    "w014",
+    "w293",
+    "w082",
+    "w446",
+    "w136"
+   ],
+   "quiz": [
+    "w1278",
+    "w918",
+    "w680",
+    "w014",
+    "w293",
+    "w446"
+   ],
+   "words": 104
+  },
+  {
+   "id": "c07",
+   "tag": "お金・社会のしくみ",
+   "title": "Money Doubles Slowly, Then Fast",
+   "titleJa": "お金はゆっくり2倍になり、やがて加速する",
+   "en": "Money you {{save|save}} in a bank can {{earn|earn}} a little extra each year. The {{surprising|surprise}} part is that the extra money also earns extra money. {{Suppose|suppose}} your savings {{grow|grow}} by six percent a year. A simple trick called the Rule of 72 says: {{divide|divide}} 72 by 6, and you get 12. So your money doubles in about twelve years, and again after twenty-four. The longer you wait, the faster the total {{increases|increase}}. That is why people who {{invest|invest}} early often end up with more than people who start late, even if they put in less each month. You do not need to be rich. If you can {{afford|afford}} a small amount, time does most of the work, so it takes less {{effort|effort}} than you think.",
+   "ja": "銀行にためたお金は、毎年少しずつ増えることがある。おどろくのは、その増えたお金がさらにお金を生むことだ。貯金が年6パーセントで増えるとしよう。「72の法則」という簡単な方法では、72を6で割って12になる。つまり、お金は約12年で2倍になり、24年後にもう一度2倍になる。待てば待つほど、合計は速く増える。だから、早く投資を始めた人は、毎月の金額が少なくても、遅く始めた人より多くなることがよくある。お金持ちである必要はない。少額でも出せるなら、あとは時間がほとんどやってくれるので、思ったより努力はいらない。",
+   "summary": "利子にも利子がつく。早く始めれば、少額でも時間が味方になる。",
+   "qs": [
+    {
+     "q": "本文で「おどろくのは」と述べられている点はどれですか。",
+     "opts": [
+      "銀行はお金を貸してくれないこと",
+      "増えたお金にも、さらにお金が増えること",
+      "お金は使えば使うほど増えること",
+      "貯金は毎年減ること"
+     ],
+     "ans": 1,
+     "why": "「増えたお金がさらにお金を生む」ことが驚くべき点です。"
+    },
+    {
+     "q": "年6パーセントで増える場合、お金が2倍になる目安は約何年ですか。",
+     "opts": [
+      "約6年",
+      "約12年",
+      "約24年",
+      "約72年"
+     ],
+     "ans": 1,
+     "why": "72÷6＝12。約12年で2倍になります。"
+    },
+    {
+     "q": "筆者の考えに合うものはどれですか。",
+     "opts": [
+      "お金持ちでなければ投資はできない",
+      "遅く始めても結果は同じだ",
+      "少額でも早く始めれば、時間が味方になる",
+      "貯金は使い切るのがよい"
+     ],
+     "ans": 2,
+     "why": "早く始めた人のほうが多くなり、少額でも時間がほとんどやってくれると述べています。"
+    }
+   ],
+   "vocab": [
+    "w034",
+    "w146",
+    "w438",
+    "w680",
+    "w404",
+    "w145",
+    "w017",
+    "w856",
+    "w128",
+    "w365"
+   ],
+   "quiz": [
+    "w146",
+    "w856",
+    "w128",
+    "w017",
+    "w145"
+   ],
+   "words": 125
+  },
+  {
+   "id": "c08",
+   "tag": "オチ付き小話",
+   "title": "The 500-Yen Alarm",
+   "titleJa": "500円の目覚まし",
+   "en": "Ken could never wake up on time. He had three alarm clocks, but he turned them all off in his sleep. One night he made a {{promise|promise}} to his friend: \"If I am late tomorrow, I will give you 500 yen.\" The next morning, Ken jumped out of bed at six and {{shouted|shout}}, \"You can't have my money!\" Psychologists say people {{suffer|suffer}} more from losing money than they enjoy {{gaining|gain}} the same amount. That small {{pressure|pressure}} was enough. It took almost no {{effort|effort}}. Ken {{succeeded|succeed}} in changing his {{habit|habit}}, and he is now {{determined|determine}} never to be late again. But his friend is always {{tired|tired}}, because Ken sends him a message at six every morning: \"I'm awake!\"",
+   "ja": "ケンは、どうしても時間どおりに起きられなかった。目覚まし時計を3つ持っていたが、寝ぼけて全部止めてしまう。ある夜、彼は友だちに約束した。「明日遅刻したら、500円あげる。」翌朝、ケンは6時にとび起きて叫んだ。「おれの金はやらないぞ！」心理学者によれば、人は同じ金額でも、得をする喜びより、失うつらさのほうを大きく感じる。その小さなプレッシャーで十分だった。ほとんど努力もいらなかった。ケンは習慣を変えることに成功し、もう二度と遅刻しないと決めている。ところが友だちはいつも眠そうだ。毎朝6時に、ケンから「起きたよ！」とメッセージが来るからだ。",
+   "summary": "お金を失う不安は強い動機になる。ただし、巻きこまれた友だちは寝不足。",
+   "qs": [
+    {
+     "q": "ケンが友だちとした約束はどれですか。",
+     "opts": [
+      "明日、早起きして朝食をおごる",
+      "遅刻したら500円を渡す",
+      "目覚まし時計を友だちにあげる",
+      "毎朝、友だちを起こす"
+     ],
+     "ans": 1,
+     "why": "「明日遅刻したら、500円あげる」と約束しました。"
+    },
+    {
+     "q": "心理学者の説明として、本文に合うものはどれですか。",
+     "opts": [
+      "人はお金を失うことを気にしない",
+      "人は得をする喜びより、失うつらさを大きく感じる",
+      "人は少額のお金には反応しない",
+      "人は友だちとの約束を守りやすい"
+     ],
+     "ans": 1,
+     "why": "「得をする喜びより、失うつらさのほうを大きく感じる」と書かれています。"
+    },
+    {
+     "q": "この話のオチとして正しいものはどれですか。",
+     "opts": [
+      "ケンは今でも毎日遅刻している",
+      "ケンは起きられるようになったが、友だちが毎朝のメッセージで寝不足になった",
+      "友だちが500円をもらった",
+      "ケンは目覚まし時計をやめた"
+     ],
+     "ans": 1,
+     "why": "最後に、ケンから毎朝6時にメッセージが来て友だちが眠そうだ、というオチがあります。"
+    }
+   ],
+   "vocab": [
+    "w154",
+    "w214",
+    "w436",
+    "w425",
+    "w656",
+    "w365",
+    "w1209",
+    "w083",
+    "w230",
+    "w321"
+   ],
+   "quiz": [
+    "w436",
+    "w656",
+    "w1209",
+    "w230"
+   ],
+   "words": 117
   }
  ]
 }
