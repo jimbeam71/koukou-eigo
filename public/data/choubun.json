@@ -519,6 +519,333 @@
     "w230"
    ],
    "words": 117
+  },
+  {
+   "id": "c09",
+   "tag": "雑学",
+   "title": "Why Is the Sky Blue, and the Sunset Red?",
+   "titleJa": "空が青く、夕焼けが赤いのはなぜ？",
+   "en": "Sunlight looks white, but it {{contains|contain}} many colors. When it enters the air, tiny gas particles {{scatter|scatter}} blue light much more than red light. This {{causes|cause}} the sky to look blue during the day. At sunset, the sun is low, so its light must {{travel|travel}} a longer {{distance|distance}} through the air before it reaches your eyes. Most of the blue light is scattered away on the way, and mostly red and orange light is left. This {{effect|effect}} is why sunsets look so red. Clouds and the {{surface|surface}} of the sea {{reflect|reflect}} that light and make the evening even more {{attractive|attract}}. The same {{ordinary|ordinary}} sunlight makes a blue afternoon and a red evening. Only the distance changes.",
+   "ja": "太陽の光は白く見えるが、実はたくさんの色を含んでいる。光が空気に入ると、小さな気体の粒が、赤い光よりずっと多く青い光を散らす。そのため、昼の空は青く見える。夕方は太陽が低いので、光は目に届くまでに、空気の中をより長い距離進まなければならない。青い光の多くは途中で散ってしまい、赤やオレンジの光が主に残る。この効果が、夕焼けを赤くしている。雲や海面がその光を反射して、夕方の空はいっそう魅力的になる。同じ普通の太陽の光が、青い昼と赤い夕方をつくる。変わるのは距離だけだ。",
+   "summary": "同じ太陽の光でも、空気の中を通る距離で色が変わる。昼は青、夕方は赤。",
+   "qs": [
+    {
+     "q": "昼の空が青く見える理由として、本文に合うものはどれですか。",
+     "opts": [
+      "海の色が空に映るから",
+      "空気中の小さな粒が、青い光を赤い光よりずっと多く散らすから",
+      "太陽の光が青いから",
+      "雲が青い光を出すから"
+     ],
+     "ans": 1,
+     "why": "「小さな気体の粒が、赤い光よりずっと多く青い光を散らす」とあります。"
+    },
+    {
+     "q": "夕焼けが赤く見える理由として、本文に合うものはどれですか。",
+     "opts": [
+      "太陽が赤い光だけを出すから",
+      "光が空気の中を長い距離進み、青い光の多くが途中で散るから",
+      "雲が赤い色をしているから",
+      "夕方は空気が汚れているから"
+     ],
+     "ans": 1,
+     "why": "夕方は光が長い距離を通り、青い光の多くが散って、赤やオレンジが残ります。"
+    },
+    {
+     "q": "本文の内容に合うものはどれですか。",
+     "opts": [
+      "昼と夕方で、太陽の光は別のものだ",
+      "同じ光でも、通る距離で空の色が変わる",
+      "夕焼けは雲だけが原因だ",
+      "海の色が空の色を決めている"
+     ],
+     "ans": 1,
+     "why": "最後に「同じ太陽の光が青い昼と赤い夕方をつくる。変わるのは距離だけ」とあります。"
+    }
+   ],
+   "vocab": [
+    "w064",
+    "w1047",
+    "w136",
+    "w303",
+    "w364",
+    "w096",
+    "w758",
+    "w1038",
+    "w062",
+    "w081"
+   ],
+   "quiz": [
+    "w1047",
+    "w364",
+    "w1038",
+    "w062",
+    "w758",
+    "w081"
+   ],
+   "words": 116
+  },
+  {
+   "id": "c10",
+   "tag": "生活の裏技",
+   "title": "Write Down Your Worries",
+   "titleJa": "テスト前は、不安を書き出す",
+   "en": "Before an important exam, many students feel {{nervous|nervous}}. Strong {{pressure|pressure}} can make the brain worry instead of think. One study found a simple way to {{reduce|reduce}} this kind of {{anxiety|anxiety}}: students wrote about their worries for ten minutes right before the test. They got better scores than students who did nothing. The writing seems to {{release|release}} space in the brain that worry was using. It takes little {{effort|effort}}, and you do not need special tools, only a pencil and paper. It may not {{improve|improve}} your knowledge, but it can help you {{perform|perform}} closer to your real {{ability|ability}}. If you cannot {{manage|manage}} to relax, try writing first.",
+   "ja": "大事な試験の前、多くの生徒は緊張する。強いプレッシャーは、脳に考えさせるかわりに、心配させてしまう。ある研究が、この種の不安を減らす簡単な方法を見つけた。テストの直前に、10分間、自分の心配ごとを書くのだ。何もしなかった生徒より、よい点を取った。書くことで、心配が使っていた脳の余裕があくらしい。努力はほとんどいらず、特別な道具もいらない。えんぴつと紙だけでよい。知識が増えるわけではないが、本来の力に近い成績を出す助けになる。リラックスできないときは、まず書いてみよう。",
+   "summary": "テスト直前の10分、不安を紙に書く。本来の力を出す助けになる。",
+   "qs": [
+    {
+     "q": "強いプレッシャーは脳にどんな影響を与えますか。",
+     "opts": [
+      "考えるかわりに、心配してしまう",
+      "記憶力が必ずよくなる",
+      "眠くなる",
+      "計算が速くなる"
+     ],
+     "ans": 0,
+     "why": "「脳に考えさせるかわりに、心配させてしまう」とあります。"
+    },
+    {
+     "q": "研究で、生徒たちは何をしましたか。",
+     "opts": [
+      "テストの前に、10分間運動した",
+      "テストの直前に、10分間、心配ごとを書いた",
+      "テストの前日に、徹夜で勉強した",
+      "深呼吸だけをした"
+     ],
+     "ans": 1,
+     "why": "「テストの直前に、10分間、自分の心配ごとを書いた」とあります。"
+    },
+    {
+     "q": "筆者の考えに合うものはどれですか。",
+     "opts": [
+      "書き出すと、知識そのものが増える",
+      "書き出すと、本来の力を出す助けになる",
+      "書き出すより、何もしないほうがよい",
+      "特別な道具が必要だ"
+     ],
+     "ans": 1,
+     "why": "「知識が増えるわけではないが、本来の力に近い成績を出す助けになる」とあります。"
+    }
+   ],
+   "vocab": [
+    "w250",
+    "w656",
+    "w018",
+    "w875",
+    "w904",
+    "w365",
+    "w010",
+    "w766",
+    "w185",
+    "w072"
+   ],
+   "quiz": [
+    "w018",
+    "w875",
+    "w904",
+    "w766",
+    "w185",
+    "w072",
+    "w010"
+   ],
+   "words": 106
+  },
+  {
+   "id": "c11",
+   "tag": "人間心理",
+   "title": "Why \"Free\" Is So Powerful",
+   "titleJa": "「無料」がやたら強いわけ",
+   "en": "Imagine a shop selling two chocolates: a plain one for one yen and a fine one for fifteen yen. Most people pick the fine one. Now {{reduce|reduce}} both prices by one yen: the plain chocolate becomes free, and the fine one costs fourteen. Suddenly, most people take the free one, although the price difference is exactly the same. Why? A free item feels like a pure {{benefit|benefit}} with no {{risk|risk}}, so it strongly {{attracts|attract}} us. We {{tend|tend}} to forget to {{compare|compare}} the real {{advantage|advantage}} of each choice. A {{rational|rational}} buyer should check what he really {{expects|expect}} from the product. So before any {{decision|decision}}, ask yourself: would I still want this if it cost one yen?",
+   "ja": "2つのチョコレートを売る店を想像しよう。ふつうのチョコは1円、上等なチョコは15円だ。たいていの人は上等なほうを選ぶ。ここで、両方を1円ずつ値下げする。ふつうのチョコは無料になり、上等なほうは14円になる。すると急に、ほとんどの人が無料のほうを選ぶ。値段の差はまったく同じなのに。なぜか。無料のものは、リスクのない純粋な得に感じられ、強く引きつけられるからだ。人はそれぞれの選択肢の本当の利点を比べるのを忘れがちだ。理性的な買い手なら、その商品に本当に何を期待するかを確かめるはずだ。だから、決める前に自分に聞こう。「1円でもほしいだろうか？」",
+   "summary": "無料は強烈に引きつける。「1円でもほしいか」で判断しよう。",
+   "qs": [
+    {
+     "q": "両方の値段を1円ずつ下げると、どうなりましたか。",
+     "opts": [
+      "上等なチョコがもっと売れた",
+      "無料のチョコを選ぶ人が急に増えた",
+      "誰も買わなくなった",
+      "どちらも同じくらい売れた"
+     ],
+     "ans": 1,
+     "why": "「急に、ほとんどの人が無料のほうを選ぶ」とあります。"
+    },
+    {
+     "q": "無料のものが強く引きつける理由として、本文に合うものはどれですか。",
+     "opts": [
+      "いつも質がよいから",
+      "リスクのない、純粋な得に感じられるから",
+      "広告が多いから",
+      "値段を比べやすいから"
+     ],
+     "ans": 1,
+     "why": "「リスクのない純粋な得に感じられる」とあります。"
+    },
+    {
+     "q": "筆者がすすめている考え方はどれですか。",
+     "opts": [
+      "無料のものを必ず選ぶ",
+      "1円でもほしいか考えてから決める",
+      "高いものを選ぶ",
+      "値段を見ないで決める"
+     ],
+     "ans": 1,
+     "why": "最後に「1円でもほしいだろうか」と自分に聞くよう勧めています。"
+    }
+   ],
+   "vocab": [
+    "w018",
+    "w013",
+    "w446",
+    "w062",
+    "w030",
+    "w063",
+    "w177",
+    "w1065",
+    "w148",
+    "w745"
+   ],
+   "quiz": [
+    "w013",
+    "w062",
+    "w030",
+    "w063",
+    "w177",
+    "w1065"
+   ],
+   "words": 115
+  },
+  {
+   "id": "c12",
+   "tag": "お金・社会のしくみ",
+   "title": "Why Umbrellas Cost More When It Rains",
+   "titleJa": "雨の日に傘が高くなるのはなぜ？",
+   "en": "On a sunny day, a station shop may sell an umbrella for 500 yen. When rain starts, the same umbrella may cost 800 yen. Is the shop being unfair? Not exactly. Prices {{tend|tend}} to follow two things: how many people want something, and how much of it is available. When many people want umbrellas but the {{supply|supply}} is small, the price goes up. This is not limited to rain, and the {{cause|cause}} is always the same. Hotel rooms become {{expensive|expensive}} during holidays, and {{rare|rare}} concert tickets can sell for ten times their price. As a buyer, you can {{reduce|reduce}} the cost by planning ahead. {{Purchase|purchase}} an umbrella before the storm, or keep a folding one in your bag. A small plan protects your {{budget|budget}} and helps you {{afford|afford}} what you really want. Then rain becomes an {{ordinary|ordinary}} day instead of an expensive surprise.",
+   "ja": "晴れた日、駅の売店では傘が500円で売られているかもしれない。雨が降りはじめると、同じ傘が800円になることがある。店は不公平なのだろうか。そうとは言いきれない。値段は2つのことで決まりがちだ。どれだけの人がそれをほしがっているか、そして、どれだけの数があるか。傘をほしい人が多いのに数が少ないと、値段は上がる。これは雨に限らず、原因はいつも同じだ。ホテルの部屋は連休中に高くなり、めったに手に入らないコンサートのチケットは、値段の10倍で売られることもある。買う側は、先に計画することで出費を減らせる。嵐の前に傘を買うか、かばんに折りたたみ傘を入れておこう。小さな計画が予算を守り、本当にほしいものを買う余裕を生む。そうすれば雨の日は、高くつく驚きではなく、ふつうの日になる。",
+   "summary": "ほしい人が多くて数が少ないと値段は上がる。雨の前に傘を用意して出費を減らそう。",
+   "qs": [
+    {
+     "q": "同じ傘が雨のときに高くなる理由として、本文に合うものはどれですか。",
+     "opts": [
+      "店が気まぐれで値上げするから",
+      "傘をほしい人が多いのに、数が少ないから",
+      "傘の質がよくなるから",
+      "雨で運ぶのが大変だから"
+     ],
+     "ans": 1,
+     "why": "「ほしい人が多いのに数が少ないと、値段は上がる」とあります。"
+    },
+    {
+     "q": "本文に出てこない例はどれですか。",
+     "opts": [
+      "傘",
+      "ホテルの部屋",
+      "コンサートのチケット",
+      "スーパーの野菜の値引き"
+     ],
+     "ans": 3,
+     "why": "本文には、傘、ホテルの部屋、コンサートのチケットが出てきます。野菜の値引きは出てきません。"
+    },
+    {
+     "q": "筆者が買う側にすすめていることはどれですか。",
+     "opts": [
+      "雨の日は外出しない",
+      "先に計画して、嵐の前に傘を買っておく",
+      "高くなったら必ず買う",
+      "傘は借りる"
+     ],
+     "ans": 1,
+     "why": "「計画して、嵐の前に傘を買うか、折りたたみ傘を入れておく」と勧めています。"
+    }
+   ],
+   "vocab": [
+    "w030",
+    "w437",
+    "w136",
+    "w122",
+    "w198",
+    "w018",
+    "w443",
+    "w362",
+    "w128",
+    "w081"
+   ],
+   "quiz": [
+    "w437",
+    "w198",
+    "w018",
+    "w443",
+    "w362",
+    "w128"
+   ],
+   "words": 143
+  },
+  {
+   "id": "c13",
+   "tag": "生活の裏技",
+   "title": "Never Shop Hungry",
+   "titleJa": "空腹で買い物に行くな",
+   "en": "Here is an old rule of shopping: never go to the supermarket when you are hungry. {{Research|research}} suggests that hungry shoppers {{tend|tend}} to buy more food, {{especially|especially}} snacks. Every shelf {{attracts|attract}} you, and your {{appetite|appetite}} makes each cookie {{tempt|tempt}} you louder than the last. The shopping basket slowly becomes a party, and your {{budget|budget}} is not invited. The fix is simple: eat a small meal first. Then you can {{avoid|avoid}} most of the extra snacks, and you will feel less {{regret|regret}} at the cash register. A full stomach is the cheapest way to {{save|save}} money, and a bonus {{benefit|benefit}} is that you will still enjoy dinner at home.",
+   "ja": "買い物には昔からのルールがある。おなかがすいているときにスーパーへ行ってはいけない。研究によれば、空腹の買い物客は、食べ物、とくにお菓子を多く買いがちだ。どの棚にも引きつけられ、食欲のせいで、クッキーのひとつひとつが前より大きな声で誘ってくる。買い物かごはだんだんパーティー会場になり、予算は招待されない。解決策は簡単だ。先に軽く食べておく。そうすれば余計なお菓子の大半を避けられ、レジで後悔することも減る。満腹は、お金を節約するいちばん安い方法だ。おまけの利点として、家での夕食もちゃんとおいしく食べられる。",
+   "summary": "空腹だと余計に買ってしまう。先に軽く食べてから買い物に行こう。",
+   "qs": [
+    {
+     "q": "研究が示している内容として、本文に合うものはどれですか。",
+     "opts": [
+      "空腹の人は、野菜を多く買う",
+      "空腹の人は、食べ物、とくにお菓子を多く買いがちだ",
+      "満腹の人はよく買い物をする",
+      "空腹の人は買い物を早く終える"
+     ],
+     "ans": 1,
+     "why": "「空腹の買い物客は、食べ物、とくにお菓子を多く買いがち」とあります。"
+    },
+    {
+     "q": "「買い物かごはパーティーになり、予算は招待されない」の意味に近いものはどれですか。",
+     "opts": [
+      "予算が増える",
+      "余計なものがどんどん増えて、予算を守れなくなる",
+      "友だちと買い物をする",
+      "かごが重くなって運べない"
+     ],
+     "ans": 1,
+     "why": "余計な物が増え、予算が守られない、というたとえです。"
+    },
+    {
+     "q": "筆者の解決法はどれですか。",
+     "opts": [
+      "買い物に行く回数を減らす",
+      "先に軽く食べてから行く",
+      "お菓子の棚に近づかない",
+      "現金だけを持っていく"
+     ],
+     "ans": 1,
+     "why": "「解決策は簡単だ。先に軽く食べておく」とあります。"
+    }
+   ],
+   "vocab": [
+    "w279",
+    "w030",
+    "w082",
+    "w062",
+    "w1069",
+    "w1042",
+    "w362",
+    "w012",
+    "w345",
+    "w034",
+    "w013"
+   ],
+   "quiz": [
+    "w1069",
+    "w1042",
+    "w362",
+    "w012",
+    "w345",
+    "w062"
+   ],
+   "words": 108
   }
  ]
 }
